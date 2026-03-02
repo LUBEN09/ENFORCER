@@ -1,0 +1,5 @@
+{
+  "name": "Enforcer",
+  "description": "AI-powered fitness app that locks distractions until you complete your workout.",
+  "requestFramePermissions": []
+}
